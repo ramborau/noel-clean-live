@@ -84,7 +84,7 @@ const Contact: React.FC = () => {
                 </div>
                 <h4 className="text-2xl font-bold text-gray-900 mb-2">Message Sent!</h4>
                 <p className="text-gray-600 mb-8">Thank you for contacting THE LAUNDRYCO. We will get back to you shortly.</p>
-                <button 
+                <button
                   onClick={() => setFormStatus('idle')}
                   className="text-brand-600 font-bold hover:underline"
                 >
@@ -97,11 +97,11 @@ const Contact: React.FC = () => {
                 <form className="space-y-4" onSubmit={handleSubmit}>
                   <div>
                     <label className="block text-sm font-medium text-gray-700 mb-1">Name</label>
-                    <input 
+                    <input
                       required
-                      type="text" 
-                      className={inputClasses} 
-                      placeholder="Your Name" 
+                      type="text"
+                      className={inputClasses}
+                      placeholder="Your Name"
                     />
                   </div>
                   <div>
@@ -135,15 +135,15 @@ const Contact: React.FC = () => {
                   </div>
                   <div>
                     <label className="block text-sm font-medium text-gray-700 mb-1">Message</label>
-                    <textarea 
+                    <textarea
                       required
-                      rows={4} 
-                      className={inputClasses} 
+                      rows={4}
+                      className={inputClasses}
                       placeholder="I have a silk dress that needs cleaning..."
                     ></textarea>
                   </div>
-                  <button 
-                    type="submit" 
+                  <button
+                    type="submit"
                     disabled={formStatus === 'sending'}
                     className="w-full bg-brand-600 text-white font-bold py-3 rounded-lg hover:bg-brand-700 transition-all hover:-translate-y-1 disabled:opacity-70 disabled:cursor-not-allowed flex items-center justify-center gap-2"
                   >
