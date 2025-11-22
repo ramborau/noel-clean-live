@@ -48,7 +48,7 @@ const Footer: React.FC<NavProps> = ({ navigate }) => {
               Road 19, Building 23<br/>
               Flat/Shop 0<br/>
               <br/>
-              +973 1234 5678
+              +973 3424 0115
             </address>
             <div className="flex gap-4 mt-4">
                 <a href="#" className="text-gray-400 hover:text-white"><Facebook size={20} /></a>

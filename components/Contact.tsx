@@ -49,7 +49,7 @@ const Contact: React.FC = () => {
                 </div>
                 <div>
                   <h4 className="font-bold text-gray-900">Phone</h4>
-                  <p className="text-gray-600">+973 1234 5678</p>
+                  <p className="text-gray-600">+973 3424 0115</p>
                 </div>
               </div>
 

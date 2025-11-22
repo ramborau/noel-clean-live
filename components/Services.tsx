@@ -39,6 +39,36 @@ const Services: React.FC = () => {
           </p>
         </div>
 
+        {/* Services Image Section */}
+        <div className="mb-12 grid md:grid-cols-2 gap-6">
+          <div className="rounded-2xl overflow-hidden shadow-lg">
+            <div className="relative h-[300px] w-full bg-gray-200">
+              <img
+                src="/images/unnamed%20(2).jpg"
+                alt="Freshly laundered folded shirts and towels"
+                className="w-full h-full object-cover"
+                onError={(e) => {
+                  const target = e.target as HTMLImageElement;
+                  target.style.display = 'none';
+                }}
+              />
+            </div>
+          </div>
+          <div className="rounded-2xl overflow-hidden shadow-lg">
+            <div className="relative h-[300px] w-full bg-gray-200">
+              <img
+                src="/images/Gemini_Generated_Image_mrwqg6mrwqg6mrwq%20(1).png"
+                alt="Washing machine with clothes during wash cycle"
+                className="w-full h-full object-cover"
+                onError={(e) => {
+                  const target = e.target as HTMLImageElement;
+                  target.style.display = 'none';
+                }}
+              />
+            </div>
+          </div>
+        </div>
+
         <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
           {services.map((service, index) => (
             <div key={index} className="bg-white rounded-xl p-8 shadow-md hover:shadow-xl transition-shadow duration-300 group">
