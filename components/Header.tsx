@@ -40,14 +40,14 @@ const Header: React.FC<NavProps> = ({ currentPage, navigate }) => {
   };
 
   return (
-    <header 
+    <header
       className="fixed w-full z-[60] transition-all duration-300 bg-[#003f60] py-5 shadow-md"
     >
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex justify-between items-center">
           {/* Logo */}
-          <div 
-            className="flex items-center cursor-pointer gap-2" 
+          <div
+            className="flex items-center cursor-pointer gap-2"
             onClick={() => handleNavClick(Page.HOME)}
           >
             <div className="bg-white/20 p-2 rounded-lg text-white shadow-sm">
