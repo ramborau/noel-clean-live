@@ -9,15 +9,21 @@ interface HeroProps {
 const Hero: React.FC<HeroProps> = ({ onBookClick, onContactClick }) => {
   return (
     <section id="hero" className="relative h-screen min-h-[600px] flex items-center justify-start overflow-hidden bg-brand-900">
-      {/* Background Image */}
+      {/* Background Video */}
       <div className="absolute inset-0 z-0 bg-brand-900">
-        <img
-          src="/images/Gemini_Generated_Image_mrwqg6mrwqg6mrwq.png"
-          alt="Commercial laundry room with industrial washing machines"
+        <video
+          src="/images/1.mp4"
+          poster="/images/Gemini_Generated_Image_mrwqg6mrwqg6mrwq.png"
+          autoPlay
+          loop
+          muted
+          playsInline
           className="w-full h-full object-cover"
-          onError={(e) => {
-            const target = e.target as HTMLImageElement;
-            target.style.display = 'none';
+          onLoadedData={(e) => {
+            const video = e.target as HTMLVideoElement;
+            video.play().catch(() => {
+              // Autoplay was prevented, video will show poster image
+            });
           }}
         />
         {/* Overlay - Deep blue gradient to match brand identity and screenshot */}
